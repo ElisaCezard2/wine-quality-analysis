@@ -81,4 +81,4 @@ L'étude met également en évidence l'importance de certaines variables physico
 ## Contenu du dépôt
 
 - `wine-quality-analysis.ipynb` : notebook contenant l'ensemble des analyses exploratoires, statistiques, multivariées et des modèles prédictifs.
-- `Rapport.pdf` : rapport présentant la démarche, les analyses et les résultats du projet.
+- `docs/Rapport.pdf` : rapport présentant la démarche, les analyses et les résultats du projet.
